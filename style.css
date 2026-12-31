@@ -1,0 +1,43 @@
+@font-face { font-family: "Chakra Petch"; src: url(title.ttf); font-weight: 700; font-display: swap; }
+:root { --deep: #0d2b30; --panel: #153c42; --shell: #f1ebdd; --soft: #b9cdca; --gold: #e0aa3e; --glow: #68e8b8; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--deep); color: var(--shell); font: 1.0625rem/1.65 "Segoe UI", system-ui, -apple-system, Roboto, sans-serif; }
+h1, h2, nav, footer nav { font-family: "Chakra Petch", "Segoe UI", sans-serif; font-weight: 700; }
+h2 { font-size: 1.6rem; line-height: 1.2; margin: 0 0 .5rem; text-wrap: balance; }
+a { color: var(--glow); text-underline-offset: .2em; }
+a:focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; }
+img { display: block; max-width: 100%; height: auto; }
+.wrap { width: min(70rem, 100% - 2.5rem); margin-inline: auto; }
+
+.hero { min-height: min(46rem, 88vh); display: flex; align-items: flex-end; background: linear-gradient(to top, var(--deep), rgb(13 43 48 / .55) 45%, rgb(13 43 48 / 0) 80%), url(images/city.jpg) 72% top / cover; padding-bottom: 3rem; }
+.hero h1 { margin: 0; width: min(34rem, 100%); }
+.hero p { max-width: 36rem; font-size: 1.25rem; line-height: 1.5; margin: 1rem 0 0; }
+.hero .soon { color: var(--gold); font-weight: 600; font-size: 1.0625rem; }
+
+.shot { display: grid; grid-template-columns: 3fr 2fr; gap: 2.5rem; align-items: center; margin-block: 4rem; }
+.shot:nth-of-type(even) { grid-template-columns: 2fr 3fr; }
+.shot:nth-of-type(even) img { order: 2; }
+.shot img { border: 3px solid var(--gold); }
+.shot p { margin: 0; color: var(--soft); }
+
+.help { background: var(--panel); padding-block: 3rem; margin-top: 5rem; }
+.help p { max-width: 42rem; margin: 0 0 1rem; }
+footer { padding-block: 2rem; color: var(--soft); }
+footer nav, .top nav { display: flex; flex-wrap: wrap; gap: .5rem 1.75rem; }
+footer p { margin: 1rem 0 0; font-size: .95rem; }
+
+.top { border-bottom: 3px solid var(--gold); padding-block: 1rem; }
+.top .wrap { display: flex; flex-wrap: wrap; gap: 1rem 2rem; align-items: center; justify-content: space-between; }
+.top img { width: 9rem; }
+.text { width: min(44rem, 100% - 2.5rem); margin: 3rem auto 4rem; }
+.text h1 { font-size: 2.4rem; line-height: 1.15; margin: 0; }
+.text h2 { margin-top: 2.5rem; }
+.text .date { color: var(--soft); margin-top: .5rem; }
+.text li { margin-bottom: .5rem; }
+
+@media (max-width: 44rem) {
+  .shot, .shot:nth-of-type(even) { grid-template-columns: 1fr; gap: 1rem; margin-block: 3rem; }
+  .shot:nth-of-type(even) img { order: 0; }
+  .hero { background-position: 70% top; }
+  .hero p { font-size: 1.125rem; }
+}
